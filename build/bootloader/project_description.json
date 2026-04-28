@@ -1,0 +1,25 @@
+{
+    "project_name":       "bootloader",
+    "project_path":       "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/bootloader/subproject",
+    "build_dir":          "D:/Projects/ESP32/workspace/RobotBase/build/bootloader",
+    "config_file":        "D:/Projects/ESP32/workspace/RobotBase/sdkconfig",
+    "config_defaults":    "",
+    "bootloader_elf":     "",
+    "app_elf":            "bootloader.elf",
+    "app_bin":            "bootloader.bin",
+    "git_revision":       "HEAD-HASH-NOTFOUND",
+    "target":             "esp32",
+    "rev":                "0",
+    "min_rev":            "0",
+    "max_rev":            "399",
+    "phy_data_partition": "",
+    "monitor_baud" :      "115200",
+    "monitor_toolprefix": "xtensa-esp32-elf-",
+    "config_environment" : {
+        "COMPONENT_KCONFIGS" : "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/efuse/Kconfig;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esp_common/Kconfig;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esp_hw_support/Kconfig;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esp_system/Kconfig;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/freertos/Kconfig;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/hal/Kconfig;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/log/Kconfig;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/newlib/Kconfig;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/spi_flash/Kconfig",
+        "COMPONENT_KCONFIGS_PROJBUILD" : "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/bootloader/Kconfig.projbuild;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esp_app_format/Kconfig.projbuild;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esp_rom/Kconfig.projbuild;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esptool_py/Kconfig.projbuild;E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/partition_table/Kconfig.projbuild"
+    },
+    "build_components" : [ "bootloader", "bootloader_support", "efuse", "esp_app_format", "esp_common", "esp_hw_support", "esp_rom", "esp_system", "esptool_py", "freertos", "hal", "log", "main", "micro-ecc", "newlib", "partition_table", "soc", "spi_flash", "xtensa", "" ],
+    "build_component_paths" : [ "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/bootloader", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/bootloader_support", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/efuse", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esp_app_format", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esp_common", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esp_hw_support", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esp_rom", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esp_system", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/esptool_py", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/freertos", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/hal", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/log", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/bootloader/subproject/main", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/bootloader/subproject/components/micro-ecc", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/newlib", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/partition_table", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/soc", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/spi_flash", "E:/Programms/Espressif/Espressif/frameworks/esp-idf-v5.0.1/components/xtensa", "" ],
+    "debug_prefix_map_gdbinit": ""
+}
